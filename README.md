@@ -14,7 +14,7 @@ timeline
         : Brand Engine v1 (brand extraction: colors, fonts, tone rules)
         : AI Caption Generator v2 (tone presets, industry styles)
         : Unified Design System across all outputs
-        : Social Post Generator v1 (static + carousel, no video)
+        : Social Post Generator v1 (via integrations: static + carousel + video)
         : Scheduling v1 (Instagram + Facebook)
         : Inbound Sales Assist v0 (DMs, form leads, WhatsApp — human approval, no CRM)
 
