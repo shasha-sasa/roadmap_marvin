@@ -11,10 +11,10 @@ timeline
         : Sales = shallow signal only (no full system)
 
     2026 Q1 — Foundation & Differentiation
-        : Brand Engine v1 (brand extraction: colors, fonts, tone rules)
+        : Brand Engine v1 (brand extraction -> colors, fonts, tone rules)
         : AI Caption Generator v2 (tone presets, industry styles)
         : Unified Design System across all outputs
-        : Social Post Generator v1 (via integrations: static + carousel + video)
+        : Social Post Generator v1 (via integrations -> static + carousel + video)
         : Scheduling v1 (Instagram + Facebook)
         : Inbound Sales Assist v0 (DMs, form leads, WhatsApp — human approval, no CRM)
 
@@ -38,7 +38,7 @@ timeline
         : Template Marketplace v1 (first external contributors)
         : Platform Hardening (security, billing, reliability)
         : Unit Economics Validation (CAC, LTV, margins)
-        : Reality Gate: If 6-month retention < 40% → no expansion in 2027
+        : Reality Gate -> If 6-month retention < 40% → no expansion in 2027
 
     2027 — Strategy
         : Expand only into adjacent revenue workflows
